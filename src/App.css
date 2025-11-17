@@ -1,42 +1,59 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+/* App.css */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212; /* Dark background */
+  color: #e0e0e0; /* Light grey text for contrast */
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #1f1f1f; /* Slightly lighter dark for header */
+  color: #ff6f61; /* Warm accent color for text */
+  padding: 30px 0;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+header p {
+  font-size: 1.2rem;
+  color: #ff9e80; /* lighter accent for subtitle */
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+section {
+  background-color: #1e1e1e; /* Dark grey section background */
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 700px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.7); /* subtle shadow */
 }
 
-.card {
-  padding: 2em;
+.movie-card {
+  background-color: #2a2a2a; /* Darker card background */
+  margin: 15px 0;
+  padding: 15px;
+  border-left: 5px solid #ff6f61; /* accent color */
+  border-radius: 5px;
 }
 
-.read-the-docs {
-  color: #888;
+.movie-card h3 {
+  margin: 0 0 5px 0;
+  color: #ffa500; /* bright orange title for contrast */
+}
+
+.movie-card p {
+  margin: 5px 0;
+  color: #cccccc; /* light grey text */
+}
+
+.preferences p {
+  margin: 5px 0;
+  font-weight: bold;
+  color: #ffcc80; /* softer accent for preference text */
 }

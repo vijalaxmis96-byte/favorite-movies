@@ -22,10 +22,10 @@ const movies = [
 ];
 
 const MovieList = () => (
-  <section style={{ padding: "0 20px", marginBottom: "20px" }}>
+  <section>
     <h2>My Top Movies</h2>
     {movies.map((movie, index) => (
-      <div key={index} style={{ marginBottom: "10px", padding: "10px", border: "1px solid #ccc" }}>
+      <div key={index} className="movie-card">
         <h3>{movie.title}</h3>
         <p><strong>Genre:</strong> {movie.genre}</p>
         <p>{movie.reason}</p>
